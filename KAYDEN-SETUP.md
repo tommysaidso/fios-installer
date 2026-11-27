@@ -43,7 +43,9 @@ means the graphics card is ready. 🎉
 
 ## 🟦 PART 3 — Install the extra studio tools (~10 min)
 1. Same page (**https://github.com/tommysaidso/fios-installer/releases/latest**), download
-   **`Install-Studio-Tools.bat`**.
+   **`Install-Studio-Tools.bat`**. This release also bundles the librarian helper
+   scripts for the desktop shortcuts: `Install-Librarian-Shortcuts.ps1` and
+   `librarian-session.ps1`.
 2. **Double-click it** → click **Yes**.
 3. Leave it running — it installs Node, GitHub, Cloudflare, and Google Cloud automatically.
 4. When it says **DONE**, close it.

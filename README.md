@@ -4,6 +4,9 @@ Sets up the **FIOS** AI studio on your Windows PC: installs ComfyUI + all FIOS c
 the comic model pack, and configures **PyTorch CUDA 12.8** so it runs on any NVIDIA card from
 the **RTX 2060 through the RTX 50-series (5060/5070/5080/5090 / Blackwell)**.
 
+This release also includes the librarian helper scripts used by the studio launcher:
+`librarian-session.ps1` and `Install-Librarian-Shortcuts.ps1`.
+
 ## Install (easiest)
 1. **Download** [`Install-FIOS.bat`](../../releases/latest/download/Install-FIOS.bat) (from the latest release).
 2. **Double-click it.** Approve the admin prompt. Leave it running (~30–40 min, mostly downloads).
